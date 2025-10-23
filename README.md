@@ -1,4 +1,1 @@
-# new-for-badges
-new repository
-
-editing 
+# new-repository for new learning 
